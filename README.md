@@ -45,6 +45,9 @@ Run SmartGuards while nothing else uses the reader. If `LOCKED` appears, raise
 `LOCKED_THRESHOLD_MS` in `smart_guards.py` above your reader's normal response
 time.
 
+Results:
+<img width="738" height="291" alt="image" src="https://github.com/user-attachments/assets/35365d00-baa5-4ded-8227-82bf1f0b2131" />
+
 ## Limitations
 
 - It does not identify the other process or what it did.
